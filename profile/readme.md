@@ -32,7 +32,7 @@ Espaço público para criar, organizar e publicar jogos autorais de diferentes e
 | [caranguejada-game-web](https://github.com/playlab-studio/caranguejada-game-web) | TypeScript · Web Game | Jogo web *Caranguejada*, disponível para jogar diretamente no navegador |
 | [corridamaluca-game-web](https://github.com/playlab-studio/corridamaluca-game-web) | JavaScript · Web Game | Jogo web *Corrida Maluca*, experiência arcade jogável no navegador |
 | [5diasparasair-game-web](https://github.com/playlab-studio/5diasparasair-game-web) | TypeScript · Web Game | Jogo web *5 Dias Para Sair*, projeto interativo jogável direto no navegador |
-| [tv-game-web](https://github.com/playlab-studio/tv-game-web) | TypeScript · Web Game | Jogo web *Cinema virtual multiplayer*, projeto interativo jogável direto no navegador para assitir tramissoes e videos no youtube |
+| [tv-game-web](https://github.com/playlab-studio/tv-game-web) | JavaScript · Web Game | Jogo web *Cinema virtual multiplayer*, projeto interativo jogável direto no navegador para assitir tramissoes e videos no youtube |
 | [.github](https://github.com/playlab-studio/.github) | GitHub Actions · Templates | Configurações globais da organização, perfil público e workflows compartilhados |
 
 ## Áreas de foco
